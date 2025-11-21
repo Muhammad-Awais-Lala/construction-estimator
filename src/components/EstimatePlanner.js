@@ -368,10 +368,10 @@ const EstimatePlanner = ({ onEstimateComplete }) => {
   };
 
   return (
-    <div className="py-5">
+    <div className="py-3">
       <div className="container">
         <div className="row justify-content-center">
-          <div className="col-lg-10">
+          <div className="col-lg-12">
             <div className="card shadow-lg">
               <div className="card-header bg-primary text-white text-center">
                 <h2 className="mb-0 fs-4"><i className="bi bi-house-gear me-2"></i>Construction Estimate Planner</h2>
